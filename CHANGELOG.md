@@ -5,6 +5,19 @@ Ringr prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.0 — 2026-11-11
+
+### Added
+- **System.** Each lens says which follow-focus system its ring is for:
+  Preston, ARRI SXU-1 or Cmotion. Every ring is Preston until you change
+  it, including all the ones you already have.
+  - Once your library has rings for more than one system, the sidebar
+    files them by system first.
+  - Search can look at the system, and Add Next in Set carries it over.
+  - Export 3D Ring and sharing are Preston only for now: the 3D blank is
+    a Preston ring, and the shared database can't yet say which system a
+    ring is for.
+
 ## 0.16.2 — 2026-10-30
 
 ### Changed
