@@ -284,6 +284,19 @@ Ringr prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.17.1 — 2026-11-11
+
+#### Added
+- **Rings for any system can be shared.** A shared ring now says which
+  system it's for. Browse has a System column, and searching for "arri"
+  finds ARRI rings.
+  - Taking a ring keeps its system. Taking a ring for another system
+    than your copy of that lens warns you that the stops won't line up.
+  - Preston rings go up exactly as before. A ring for another system is
+    left out by copies of Ringr older than this one, so they never mistake
+    it for a Preston ring.
+  - Export 3D Ring is still Preston only.
+
 ### 0.17.0 — 2026-11-11
 
 #### Added
