@@ -1,9 +1,36 @@
 # Changelog
 
-Ringr prints marking rings for Preston iris hand units.
+IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
+
+## 0.17.4 — 2026-11-30
+
+### Added
+- **Report or hide somebody else's shared ring or collection.** Right-click
+  one in Browse, or use Report or Hide when taking a ring.
+  - A report goes to whoever looks after the shared rings, who can take
+    it down.
+  - Hide Everything from a sharer removes all of their rings and
+    collections from this Mac's lists.
+  - IrisRingr ▸ Show Hidden Sharers brings them back.
+
+### Changed
+- The Mac App Store copy doesn't come with lens makers' logos. Import
+  your own.
+
+## 0.17.3 — 2026-11-30
+
+### Changed
+- **Ringr is now IrisRingr.** The menus, windows, dialogs, backups and
+  the app itself all say IrisRingr now. Your library, settings and
+  identity carry over untouched.
+  - From GitHub, the app now arrives as IrisRingr.app. Once it opens
+    with your lenses, you can delete the old Ringr.app.
+  - Old download links still work.
+- The Mac App Store copy has no Buy Me a Beer. Apple only allows tips
+  through its own in-app purchase.
 
 ## 0.17.2 — 2026-11-30
 

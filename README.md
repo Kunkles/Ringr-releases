@@ -1,14 +1,14 @@
-# Ringr
+# IrisRingr
 
 **A Mac app for making Preston iris marking rings.** Type the millimetre
 positions you measured, and it prints the ring — numerals turned a
 quarter turn, ticks on the edge, cut lines at both ends — straight to a
 Brother P-touch.
 
-**[Download Ringr](../../releases/latest/download/Ringr.zip)** · macOS 14
+**[Download IrisRingr](../../releases/latest/download/IrisRingr.zip)** · macOS 14
 or later · free · [all releases](../../releases/latest)
 
-![The Ringr window: lenses on the left, the marks you measured in the
+![The IrisRingr window: lenses on the left, the marks you measured in the
 middle, the strip as it will print on the right](docs/window.png)
 
 *One window. The lens list files itself, the middle column is what you
@@ -25,11 +25,11 @@ millimetres off. Retype all of them into P-touch Editor, nudging every
 numeral into place by eye. Drag the ruler object off the canvas so it
 does not print. Print the ring.
 
-Ringr removes the retyping and the nudging, and once a lens has a saved
+IrisRingr removes the retyping and the nudging, and once a lens has a saved
 ring it removes the measuring too — the next time that lens turns up on
 a job, you print its ring and go.
 
-**The part that makes it accurate is that Ringr prints the ruler as
+**The part that makes it accurate is that IrisRingr prints the ruler as
 well.** Both strips come off the same printer at the same scale, so
 whatever the feed error is, it lands on each of them equally and cancels
 out. A stop marked at 47 mm on the ruler prints at 47 mm on the ring,
@@ -85,7 +85,7 @@ far the marks reach around the ring.*
 
 **Or read them off a photograph.** No time for a measuring ring? Put tape
 on the lens ring, mark the stops on it by hand, peel it off and lay it
-beside a Ringr ruler. **Read from Photo** takes one photograph from
+beside a IrisRingr ruler. **Read from Photo** takes one photograph from
 overhead and finds every mark. The codes printed at each end of the ruler
 tell it which ruler it is (its length, which way round it runs, which end
 is zero), so there is nothing to set. It shows the bench straightened, with
@@ -104,7 +104,7 @@ for **Set Lenses as Matching**. Matching lenses share one set of marks:
 fix a stop on one and it is fixed on all of them. Each keeps its own
 focal length, serial and label, and prints its own ring.
 
-**Ringr never decides two lenses match.** Before linking it shows how far
+**IrisRingr never decides two lenses match.** Before linking it shows how far
 anybody's stops would move, so a lens that was marked wrong, or that does
 not belong, stands out, but the call is yours.
 
@@ -115,7 +115,7 @@ too, lined up the same way.
 ### Labels and logos
 
 Add text or an image to a ring and drag it where it belongs — the focal
-length, a serial, the maker's logo. Resize it, and Ringr warns you if it
+length, a serial, the maker's logo. Resize it, and IrisRingr warns you if it
 has landed on top of a stop.
 
 Imported images are turned into the black and white a thermal head can
@@ -134,7 +134,7 @@ you want them.*
 
 ### Printing
 
-Ringr asks the printer what tape it is holding and **refuses the wrong
+IrisRingr asks the printer what tape it is holding and **refuses the wrong
 one**. It refuses a low battery too — a low-battery warning halts a job
 part way through, which wastes the tape and the ring.
 
@@ -142,9 +142,9 @@ Print one **calibration strip**, measure it, type in what you measured,
 and every ring after that is corrected for that printer.
 
 Developed against a **PT-D610BT**, over Bluetooth or a USB cable. Over
-USB Ringr talks to the printer directly — there is no print queue to set
+USB IrisRingr talks to the printer directly — there is no print queue to set
 up — and it checks the tape and confirms the finish exactly as it does
-over Bluetooth. A P-touch Ringr has not met before still prints, and is
+over Bluetooth. A P-touch IrisRingr has not met before still prints, and is
 asked what it is so the model can be supported properly.
 
 ![The print bar: the printer, the quality, what the link is doing, and
@@ -157,7 +157,7 @@ which is what makes the numbers on the ring true.*
 
 **A `.ringr` file holds your lenses, the images they use, and the
 collections they sit in.** Export the whole library, or any set of
-collections. Double-click one and Ringr opens it.
+collections. Double-click one and IrisRingr opens it.
 
 It is an ordinary zip. Rename it and any Mac can open it — a backup only
 its own app can read is not much of a backup.
@@ -185,9 +185,9 @@ Help menu.
 
 ## Installing
 
-Download **[Ringr.zip](../../releases/latest/download/Ringr.zip)** — that
+Download **[IrisRingr.zip](../../releases/latest/download/IrisRingr.zip)** — that
 link always points at the newest build — unzip it,
-drag **Ringr** to your Applications folder, and open it. macOS will ask
+drag **IrisRingr** to your Applications folder, and open it. macOS will ask
 for Bluetooth the first time; that is the printer.
 
 The app is signed with a Developer ID certificate and notarised by
@@ -197,7 +197,7 @@ Apple, so it opens without warnings and without a network connection.
 explaining it](docs/first-run.png)
 
 *The first launch walks through the real window, one control at a time.
-It is in the Help menu afterwards, and the page about what Ringr may
+It is in the Help menu afterwards, and the page about what IrisRingr may
 talk to is a choice, not an announcement.*
 
 ---
@@ -235,7 +235,7 @@ because the code at each end says which it is.
 expected instead. An email address is optional, and only worth giving if
 you want an answer; there is otherwise no way to write back.
 
-Sent with it: the Ringr and macOS versions, the printer in use and what
+Sent with it: the IrisRingr and macOS versions, the printer in use and what
 it last said, how many lenses are in your library, and the last few lines
 of the printer log unless you take them out. All of it is listed in the
 window before any of it goes, and **nothing about your lenses travels
@@ -253,7 +253,7 @@ nobody could.
 - **One printer model, proven by printing.** Everything has been printed
   on a PT-D610BT, over Bluetooth and over USB. The PT-P710BT, PT-D460BT
   and PT-D600 have since identified themselves from other people's Macs,
-  so Ringr knows them and lays out for the 128-pin head they all carry —
+  so IrisRingr knows them and lays out for the 128-pin head they all carry —
   but nobody has yet confirmed that a ring printed on one measured right
   against the ruler. Check Tape and a test strip in Debug Mode will say.
 - **Nobody has adopted a shared ring yet.** Rings can be published and
@@ -264,14 +264,14 @@ nobody could.
 
 ## Trademarks
 
-Ringr ships a handful of lens manufacturers' logos so you can put one on
+IrisRingr ships a handful of lens manufacturers' logos so you can put one on
 a ring. Those marks belong to their owners and are included only so a
 ring can say whose glass it is. No affiliation or endorsement.
 
 ## Beer
 
 Made by a DIT who got tired of retyping numbers into P-touch Editor.
-Ringr is free and always will be. If it saved you an hour at the bench,
+IrisRingr is free and always will be. If it saved you an hour at the bench,
 and you feel like it, the next one's on you —
 [venmo.com/u/Ryan-Kunkleman-1](https://venmo.com/u/Ryan-Kunkleman-1).
 
@@ -279,10 +279,37 @@ and you feel like it, the next one's on you —
 
 ## Changelog
 
-Ringr prints marking rings for Preston iris hand units.
+IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
+
+### 0.17.4 — 2026-11-30
+
+#### Added
+- **Report or hide somebody else's shared ring or collection.** Right-click
+  one in Browse, or use Report or Hide when taking a ring.
+  - A report goes to whoever looks after the shared rings, who can take
+    it down.
+  - Hide Everything from a sharer removes all of their rings and
+    collections from this Mac's lists.
+  - IrisRingr ▸ Show Hidden Sharers brings them back.
+
+#### Changed
+- The Mac App Store copy doesn't come with lens makers' logos. Import
+  your own.
+
+### 0.17.3 — 2026-11-30
+
+#### Changed
+- **Ringr is now IrisRingr.** The menus, windows, dialogs, backups and
+  the app itself all say IrisRingr now. Your library, settings and
+  identity carry over untouched.
+  - From GitHub, the app now arrives as IrisRingr.app. Once it opens
+    with your lenses, you can delete the old Ringr.app.
+  - Old download links still work.
+- The Mac App Store copy has no Buy Me a Beer. Apple only allows tips
+  through its own in-app purchase.
 
 ### 0.17.2 — 2026-11-30
 
