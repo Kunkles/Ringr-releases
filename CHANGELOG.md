@@ -5,6 +5,18 @@ Ringr prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.2 — 2026-11-30
+
+### Changed
+- **Ringr makes its own zip files.** Backups, 3D rings and Bambu projects
+  used to be made by macOS's `zip`, `unzip` and `ditto`; Ringr now reads
+  and writes them itself. Nothing changes in the files: old backups
+  still open, and Bambu Studio opens the new ones.
+- **Getting ready for the Mac App Store.** The App Store copy, IrisRingr,
+  keeps its library in its own sandbox. If you open that copy, it moves
+  your library there, and this copy will find it there too. Either way,
+  you keep one library.
+
 ## 0.17.1 — 2026-11-11
 
 ### Added
