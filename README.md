@@ -284,6 +284,16 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.17.5 — 2026-12-09
+
+#### Added
+- **Squeeze.** An anamorphic lens can record its squeeze factor: 1.0x,
+  1.25x, 1.3x, 1.5x, 1.65x, 1.8x or 2.0x. Any other lens shows 1.0x,
+  greyed out.
+  - It travels with a shared ring.
+  - Search finds it.
+  - Add Next in Set carries it over.
+
 ### 0.17.4 — 2026-11-30
 
 #### Added
