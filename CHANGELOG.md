@@ -5,6 +5,22 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.8 — 2026-12-14
+
+### Added
+- **Read marks from a video of the cylinder.** Film the two-ring cylinder
+  turning once round, the marked ring against the cylinder ruler, and
+  Cylinder ▸ Read Marks from Video… reads every mark off the ruler.
+  - The key is the zero, so positions come out as the ring's own
+    millimetres, with no shifting afterwards.
+  - The ruler's millimetre lines are counted and named by their lengths,
+    each side of where the ruler's ends meet on its own, so marks either
+    side of the key read as well as the rest.
+  - Each mark is shown in the frame that saw it best, lined in red, with
+    how many frames saw it and how much they agreed. Stops written beside
+    the marks are offered where the writing clearly says one.
+  - Nothing reaches the ring until Use, Add or Replace is pressed.
+
 ## 0.17.7 — 2026-12-14
 
 ### Added
