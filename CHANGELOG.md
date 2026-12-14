@@ -5,6 +5,12 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.6 — 2026-12-13
+
+### Fixed
+- The example photograph in the tape-reading guide no longer carries the
+  camera's metadata, including where it was taken.
+
 ## 0.17.5 — 2026-12-09
 
 ### Added
