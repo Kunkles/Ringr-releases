@@ -5,6 +5,22 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.9 — 2026-12-14
+
+### Added
+- **"Tick" in a reading's stop box.** Typing "tick" beside a mark read
+  from a video or a photograph brings it in as a tick rather than a stop.
+
+### Fixed
+- **Reading marks from a video** works with a screen or keyboard behind
+  the cylinder. Their text is the other way up from the ruler, and the
+  ruler's numbers were being read upside down because of it.
+- A wide gap between the two rings, or a shadowed end of the cylinder,
+  is no longer taken for pen ink, which had added marks that weren't
+  there and lost ones that were.
+- Tab and Return now go on down every mark in the video reading sheet,
+  scrolling as they go, instead of stopping at the bottom of the window.
+
 ## 0.17.8 — 2026-12-14
 
 ### Added
