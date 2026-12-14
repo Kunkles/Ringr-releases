@@ -5,6 +5,19 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.7 — 2026-12-14
+
+### Added
+- **Two-ring cylinder.** A tube to 3D print that holds two Preston rings
+  face to face, one slid on from each end. A single key sits in both
+  notches, so both zeros line up and neither ring turns.
+  - Cylinder ▸ Export Cylinder STL… saves it. Print it standing on one
+    end; it needs no supports.
+  - Cylinder ▸ Print Ruler for Cylinder prints the ruler for a normal or
+    a reversed ring with only its numbers turned round, so they read the
+    right way up on the cylinder.
+  - The walkthrough has a page for it.
+
 ## 0.17.6 — 2026-12-13
 
 ### Fixed
