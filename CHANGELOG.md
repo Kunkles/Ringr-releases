@@ -5,6 +5,15 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.10 — 2026-12-14
+
+### Fixed
+- **Reading marks from a video in warm light.** Pen ink was only taken to
+  be ink when it was grey, so under warm light, where black ink comes out
+  brown on a cream ring, most marks were missed. Ink now has to be darker
+  than the ring beside it and the ring's own colour, so the red of the
+  ruler's ring and the blue of a tape's end are still kept out.
+
 ## 0.17.9 — 2026-12-14
 
 ### Added
