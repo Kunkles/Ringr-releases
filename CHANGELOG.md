@@ -5,6 +5,17 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.17.11 — 2026-12-14
+
+### Fixed
+- **Reading marks from a video** of a ring pressed right against the
+  ruler, with no dark gap between them. The seam is then taken from where
+  the ruler's lines end, and which side of the numbers the lines are on
+  is found by counting them, so a hand, the flange or a keyboard behind
+  the cylinder no longer turns the ruler round.
+- A pen line that starts a few millimetres out from the seam, rather
+  than at it, is read as a mark.
+
 ## 0.17.10 — 2026-12-14
 
 ### Fixed
