@@ -284,6 +284,14 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.18.2 — 2026-12-15
+
+#### Changed
+- **Start or end a marked tape exactly where the ring starts or ends.**
+  Laid with that end on the ruler's 0 or its end line, every stop lands in
+  place with nothing to line up afterwards. Said on the printed scanning
+  mat, in the mat and photo reading sheets, and in the walkthrough.
+
 ### 0.18.1 — 2026-12-15
 
 #### Fixed
