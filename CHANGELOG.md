@@ -5,6 +5,17 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.3 — 2026-12-16
+
+### Fixed
+- **The cylinder ruler ran the wrong way.** Its ring goes on the cylinder
+  turned end for end, which reverses the scale as well as standing the
+  numbers on their heads, and only the numbers had been turned. A ruler
+  for a normal lens now runs reversed and one for a reversed lens runs
+  normal, both with their numbers turned round, so the ticks stay on the
+  edge that meets the marked ring. Reprint any cylinder ruler stuck on
+  with its ticks on the outer edge.
+
 ## 0.18.2 — 2026-12-15
 
 ### Changed
