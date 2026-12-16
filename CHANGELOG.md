@@ -5,6 +5,20 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.0 — 2026-12-15
+
+### Added
+- **A scanning mat, for reading several rings from one photograph.**
+  File ▸ Print Scanning Mat… prints a Letter sheet with six lanes, a slot
+  for the IrisRingr ruler down the middle and a code in each corner. Lay
+  a peeled-off tape in each lane with its zero at the arrow, write the
+  focal length in the box at the foot, and photograph the whole sheet.
+- File ▸ Read Scanning Mat Photo… reads every lane at once: how many
+  marks, and the focal length written under it. Choose which lanes to
+  keep, and whether each makes a new lens or adds to one you have, then
+  each lane opens in turn in the reading sheet, its zero already at the
+  arrow, to check and label before anything is saved.
+
 ## 0.17.11 — 2026-12-14
 
 ### Fixed
