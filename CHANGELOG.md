@@ -5,6 +5,18 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.6 — 2026-12-17
+
+### Changed
+- **Reading coloured marks from video finds more of them.** A ruler
+  number read with the long line beside it ("180 -") now counts, so
+  the far end of the ruler reads and the marks there are found. A
+  coloured mark needs to be seen clearly in only three frames, so one
+  fingers hid for most of the turn is still found. A red-pen video of
+  a 36mm reads all thirteen of its marks.
+- The line drawn through each mark in the reading's pictures is blue
+  when the marks are coloured, so it shows on a red mark.
+
 ## 0.18.5 — 2026-12-17
 
 ### Added
