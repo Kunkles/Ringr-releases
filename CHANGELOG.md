@@ -5,6 +5,23 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.5 — 2026-12-17
+
+### Added
+- **Private and public notes.** A Notes button beside Close Focus opens
+  both. Private notes are the notes you already had: they stay on this
+  Mac and are never shared, so jobs, rental houses and dates are safe
+  there. Public notes go with the ring when you share it, and whoever
+  takes it gets them: what the next person should know about the lens.
+  In Browse Shared Rings, a lens with public notes shows a note icon;
+  hover over it to read them. Either set can be a column on a lens card.
+- **Read coloured marks straight off a ruler.** Mark the stops across a
+  ruler ring's own lines in a bright red, green or blue pen, film it
+  turning once round, and Cylinder ▸ Read Coloured Marks on a Ruler from
+  Video… reads every mark from the ruler's numbers. No second ring and no
+  key. Black ink is not read this way: on a black-and-white ruler it is
+  lost among the ruler's own lines.
+
 ## 0.18.4 — 2026-12-16
 
 ### Added
