@@ -5,6 +5,20 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.4 — 2026-12-16
+
+### Added
+- **Choose what each lens card says.** Lens Cards… has a line under the
+  preview: each field in it is a column on the card, filled in for every
+  lens. Add squeeze, make, model, serial, format, motor or notes by
+  clicking or dragging them in, drag them along to reorder, and drag them
+  out or cross them off to remove. Focal length, close focus and widest
+  stop are still the default, and the line you last saved with is
+  remembered. Squeeze is only filled in for anamorphic lenses.
+
+### Changed
+- The close focus column on lens cards is headed CF rather than MF.
+
 ## 0.18.3 — 2026-12-16
 
 ### Fixed
