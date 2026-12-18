@@ -5,6 +5,32 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.9 — 2026-12-18
+
+### Added
+- **Each lens has its own ring size.** Ring, in the lens's details, is
+  how far round the ring its marks go on. A metal Preston ring is 207 mm;
+  a 3D-printed one can be anything, and one kit can have both. Changing
+  it moves every stop, and the text and logos beside them, to the same
+  place on the knob: a ring further round puts the same stop further
+  along. The size in Print Ruler is now only where new lenses start, and
+  the ruler is printed for the lens you are measuring.
+- Marks are carried across ring sizes by themselves: a shared ring you
+  take, lenses imported from a library on another size, and a photo or
+  video of a ruler printed for another size. Matching lenses on rings of
+  different sizes keep the same stops at the same place on the knob.
+  Marks typed or said off a ruler for another size are warned about.
+- The walkthrough has pages for ring size, Measure Lens, coloured pen on
+  the ruler and the scanning mat.
+
+### Changed
+- The ruler and the ring are stuck on with their cut line right at the
+  edge of the keyway, and the walkthrough, Print Ruler and Measure Lens
+  now say so: that edge is zero, and a ruler started away from it reads
+  every stop out by the gap.
+- A shared ring measured on another ring size no longer says the spacing
+  "still holds". It is converted, and the numbers shown are for your ring.
+
 ## 0.18.8 — 2026-12-17
 
 ### Changed
