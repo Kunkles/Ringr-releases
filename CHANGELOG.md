@@ -5,6 +5,15 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.7 — 2026-12-17
+
+### Changed
+- **IrisRingr downloads as a disk image.** Open it and drag IrisRingr
+  onto the Applications shortcut beside it. The disk is named with the
+  version, and the file downloaded from the web page is too. The disk
+  image is signed and notarised like the app, so it opens without a
+  warning. The zip downloads are still there for older links.
+
 ## 0.18.6 — 2026-12-17
 
 ### Changed

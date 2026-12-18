@@ -5,7 +5,7 @@ positions you measured, and it prints the ring — numerals turned a
 quarter turn, ticks on the edge, cut lines at both ends — straight to a
 Brother P-touch.
 
-**[Download IrisRingr](../../releases/latest/download/IrisRingr.zip)** · macOS 14
+**[Download IrisRingr](../../releases/latest/download/IrisRingr.dmg)** · macOS 14
 or later · free · [all releases](../../releases/latest)
 
 ![The IrisRingr window: lenses on the left, the marks you measured in the
@@ -185,9 +185,9 @@ Help menu.
 
 ## Installing
 
-Download **[IrisRingr.zip](../../releases/latest/download/IrisRingr.zip)** — that
-link always points at the newest build — unzip it,
-drag **IrisRingr** to your Applications folder, and open it. macOS will ask
+Download **[IrisRingr.dmg](../../releases/latest/download/IrisRingr.dmg)** — that
+link always points at the newest build — and open it. Drag **IrisRingr**
+onto the Applications shortcut beside it, then open it from Applications. macOS will ask
 for Bluetooth the first time; that is the printer.
 
 The app is signed with a Developer ID certificate and notarised by
@@ -283,6 +283,15 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
+
+### 0.18.7 — 2026-12-17
+
+#### Changed
+- **IrisRingr downloads as a disk image.** Open it and drag IrisRingr
+  onto the Applications shortcut beside it. The disk is named with the
+  version, and the file downloaded from the web page is too. The disk
+  image is signed and notarised like the app, so it opens without a
+  warning. The zip downloads are still there for older links.
 
 ### 0.18.6 — 2026-12-17
 
