@@ -5,6 +5,22 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.8 — 2026-12-17
+
+### Changed
+- **Measure Lens, one place for every way of getting marks in.** The
+  Measure Lens button beside Add Mark (and File ▸ Measure Lens…, ⇧⌘M)
+  asks how you marked the lens: the two-ring cylinder, coloured pen on
+  the ruler, tape beside a ruler, the scanning mat, or saying them. Then
+  it walks you through only that way, with its printing and its reading
+  together: print the ruler or the mat, export the cylinder, choose or
+  drop the photo or video. It opens on the way you used last.
+- Read from Photo and Speak Marks are now inside Measure Lens, and the
+  Cylinder menu is gone; everything it held is there too. Print Scanning
+  Mat stays in the File menu as well.
+- The ruler for the cylinder is printed to match the lens's twist, so
+  there is no Normal or Reversed to pick.
+
 ## 0.18.7 — 2026-12-17
 
 ### Changed
