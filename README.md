@@ -284,6 +284,16 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.18.17 — 2026-12-19
+
+#### Changed
+- **Changing a lens's system makes a copy of it, and asks first**: a
+  ring for one system is the wrong ring for another, so the lens stays
+  as it was and a copy goes onto the new system, laid out for it --
+  evenly in stops on the ARRI Hi-5, by the lens's own spacing on
+  Preston. Change This Lens is there too, for a system that was set
+  wrong in the first place, and keeps measured marks as they were read.
+
 ### 0.18.16 — 2026-12-19
 
 #### Added
