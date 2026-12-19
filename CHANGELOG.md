@@ -5,6 +5,17 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.12 — 2026-12-18
+
+### Changed
+- **Cmotion lenses start on a 255 mm ring too**, with a 255 mm ruler:
+  the Cmotion cPRO takes the same focus ring as the ARRI Hi-5 and SXU-1.
+  Their marks are kept as read, never stretched across sizes, the same
+  as Hi-5 and SXU-1 lenses.
+- Existing Cmotion lenses are put on 255 mm once, with every mark where
+  it was. Lenses already moved in 0.18.11 are not moved again, and a
+  size set by hand stays.
+
 ## 0.18.11 — 2026-12-18
 
 ### Changed
