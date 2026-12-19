@@ -5,6 +5,14 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.14 — 2026-12-18
+
+### Changed
+- **The walkthrough shows both two-ring cylinders**: the Preston one and
+  the ARRI and Cmotion one side by side, at the same scale, each with two
+  rings on it. Its cylinder page says there are two, and that Measure
+  Lens gives you the one your lens takes.
+
 ## 0.18.13 — 2026-12-18
 
 ### Added
