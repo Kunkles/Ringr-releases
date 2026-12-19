@@ -5,6 +5,23 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.11 — 2026-12-18
+
+### Changed
+- **ARRI Hi-5 and SXU-1 lenses start on a 255 mm ring**, and their
+  rulers print 255 mm long. Both take the same focus ring, 81 mm across
+  its face: 254.5 mm round bare and about 255 with tape on it.
+- Marks on a Hi-5 or SXU-1 lens are never stretched across ring sizes.
+  The ring is that size because the knob is, so marks read off it are
+  true millimetres on it. Existing SXU-1 lenses, saved at 207 mm when
+  that was the only size, are put on 255 mm once with every mark where
+  it was; so is a Hi-5 lens set up at 250 mm in 0.18.10. Shared rings,
+  imported lenses and photo and video readings for these systems keep
+  their marks as read, and the warning about a ruler printed for another
+  size no longer applies to them.
+- Changing a lens's system puts it on the new system's size without
+  moving its marks. A size set by hand is still left alone.
+
 ## 0.18.10 — 2026-12-18
 
 ### Added
