@@ -284,6 +284,17 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.18.13 — 2026-12-18
+
+#### Added
+- **A two-ring cylinder for the ARRI and Cmotion ring**: the one focus
+  ring that fits the ARRI Hi-5, WCU-4 and SXU-1 and the Cmotion cPRO.
+  Measure Lens ▸ Two-ring cylinder exports it for a lens on any of those
+  systems, and the Preston cylinder for the rest. Like the Preston one,
+  both rings slide on open ends inward and one key goes through both
+  notches; it is 0.25 mm clear of the 77 mm bore and 0.15 mm each side
+  of the key. Print it standing on one end, with no supports.
+
 ### 0.18.12 — 2026-12-18
 
 #### Changed
