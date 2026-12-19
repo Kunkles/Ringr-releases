@@ -284,6 +284,23 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+### 0.18.10 — 2026-12-18
+
+#### Added
+- **ARRI Hi-5** is one of the systems a lens can be for, beside Preston,
+  ARRI SXU-1 and Cmotion. A Hi-5 lens goes on a 250 mm ring, so its
+  ruler prints 250 mm long. Setting a lens to Hi-5 moves it onto 250 mm
+  by angle, unless its ring size was set by hand, and setting it back
+  moves it back. A shared or imported Hi-5 ring keeps its 250 mm.
+- Every reading from video and photo works with a 250 mm ruler.
+
+#### Changed
+- Measure Lens says when the two-ring cylinder or the scanning mat will
+  not take a lens's ring: the cylinder is made for Preston rings, and
+  the mat's lanes take tapes up to 213 mm.
+- Put All Lenses on Standard Sizes, in Print Ruler, puts each lens on
+  its own system's size: 250 mm for a Hi-5, the library's for the rest.
+
 ### 0.18.9 — 2026-12-18
 
 #### Added
