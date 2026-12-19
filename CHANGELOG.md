@@ -5,6 +5,25 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.16 — 2026-12-19
+
+### Added
+- **ARRI Hi-5 lens files, in and out**: File ▸ Import Hi-5 Lens Files…
+  makes a lens from each `.tab` file, on the system you choose. Ticks
+  between stops come in only when you tick the box, and the knob can
+  turn either way. File ▸ Export Hi-5 Lens File… writes a lens back out
+  as one. Not yet tried on a Hi-5, so check an exported file there
+  before relying on it.
+- **A lens keeps its iris scale, so it can change system**: a Hi-5 with
+  the lens file loaded turns evenly in stops, so set a lens to ARRI Hi-5
+  and its stops are laid out evenly (in true stops: the engraved 11 is
+  11.3). Set it back to Preston and they return to where the lens
+  itself puts them. A lens you measured yourself is asked about first,
+  never changed behind your back, and a stop you move by hand on the
+  Preston layout goes with it both ways.
+- The knob travel used for all of this is provisional, 8.5 to 204 mm
+  on a 209 mm Preston ring, until it is measured off a knob.
+
 ## 0.18.15 — 2026-12-18
 
 ### Changed
