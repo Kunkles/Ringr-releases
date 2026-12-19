@@ -5,6 +5,20 @@ IrisRingr (formerly Ringr) prints marking rings for Preston iris hand units.
 Versions are dated from the work, not from releases — this has been in
 daily use since the first one. The build number is the commit count.
 
+## 0.18.18 — 2026-12-19
+
+### Added
+- **The focal length prints by itself**: every ring carries its focal
+  length where Add Text used to put it -- "50" prints as "50mm" -- and
+  follows the Focal Length field until it is dragged. Turn it off in
+  Style, or with the bin on it. Rings that already had it typed on keep
+  the one they have rather than printing two, and Add Text now starts
+  with plain text instead of a second copy.
+- **The walkthrough asks which remote iris system you use**: Preston,
+  ARRI SXU-1, ARRI Hi-5 or Cmotion. New lenses start on it, and on its
+  ring: 255 mm for the Hi-5, SXU-1 and Cmotion. Any lens can still be
+  changed.
+
 ## 0.18.17 — 2026-12-19
 
 ### Changed
